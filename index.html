@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="VTrendd Family Salon – Premium beauty, hair, skin, makeup & laser treatments in Thanjavur. Book your appointment today." />
+    <meta name="keywords" content="salon Thanjavur, hair salon, skin treatment, makeup, beauty salon, VTrendd" />
+    <meta property="og:title" content="VTrendd Family Salon – Premium Beauty in Thanjavur" />
+    <meta property="og:description"
+        content="Your one-stop destination for hair, skin, makeup & laser treatments in Thanjavur." />
+    <title>VTrendd Family Salon | Premium Beauty & Wellness – Thanjavur</title>
+
+    <link rel="stylesheet" href="css/style1.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Favicon inline SVG -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23C9956A'/><text x='16' y='22' text-anchor='middle' font-size='16' font-family='serif' fill='white'>V</text></svg>" />
+</head>
+
+<body>
+
+    <!-- ===== PRELOADER ===== -->
+    <div id="preloader">
+        <div class="preloader-logo">VTRENDD</div>
+        <div class="preloader-bar"></div>
+    </div>
+
+    <!-- ===== OFFER POPUP ===== -->
+    <div class="popup-overlay" id="offerPopup">
+        <div class="popup-card">
+            <button class="popup-close" id="popupClose">✕</button>
+            <div class="popup-badge">🔥 Limited Time Offer</div>
+            <div class="popup-title">50% OFF</div>
+            <div class="popup-subtitle">On Lice Treatment & All Courses</div>
+            <p class="popup-desc">
+                Enroll in our Hair, Skin or Makeup courses and save 50%!
+                Also avail 50% off on our lice treatment service.
+                Valid for a limited period only.
+            </p>
+            <button class="btn btn-primary" id="popupClaimBtn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="white">
+                    <path
+                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+                    <path
+                        d="M12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.114 1.524 5.84L0 24l6.322-1.502A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.969 0-3.813-.56-5.373-1.53l-.385-.228-3.995.948.995-3.89-.253-.404A9.96 9.96 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z" />
+                </svg>
+                Claim on WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <a href="#hero" class="nav-logo">
+            <div class="nav-logo-icon">V</div>
+            <div>
+                <div class="nav-logo-text">VTRENDD</div>
+                <span class="nav-logo-sub">Family Salon</span>
+            </div>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#academy">Academy</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact" class="nav-book-btn">Book Now</a></li>
+        </ul>
+
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#academy">Academy</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact" class="nav-book-btn">📅 Book Appointment</a>
+    </div>
+
+    <!-- ===== OFFER TICKER ===== -->
+    <div class="offer-ticker" style="margin-top:80px;">
+        <div class="offer-ticker-inner">
+            <span class="offer-ticker-item">50% OFF on Lice Treatment</span>
+            <span class="offer-ticker-item">50% OFF on All Courses — Hair, Skin & Makeup</span>
+            <span class="offer-ticker-item">Professional Beauty Academy — Enroll Now</span>
+            <span class="offer-ticker-item">Premium Hair, Skin & Nail Services</span>
+            <span class="offer-ticker-item">Advanced Laser Treatments Available</span>
+            <span class="offer-ticker-item">Book Your Slot Today via WhatsApp</span>
+            <!-- Duplicate for seamless loop -->
+            <span class="offer-ticker-item">50% OFF on Lice Treatment</span>
+            <span class="offer-ticker-item">50% OFF on All Courses — Hair, Skin & Makeup</span>
+            <span class="offer-ticker-item">Professional Beauty Academy — Enroll Now</span>
+            <span class="offer-ticker-item">Premium Hair, Skin & Nail Services</span>
+            <span class="offer-ticker-item">Advanced Laser Treatments Available</span>
+            <span class="offer-ticker-item">Book Your Slot Today via WhatsApp</span>
+        </div>
+    </div>
+
+    <!-- ===== HERO ===== -->
+    <section id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">✦ Thanjavur's Premier Salon</div>
+                <h1 class="hero-title">
+                    Where Beauty<br>
+                    Meets <em>Artistry</em><br>
+                    <span class="accent-line">& Elegance</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Experience the finest in hair, skin, makeup & laser treatments.
+                    Our expert stylists bring out your most radiant self at VTrendd Family Salon.
+                </p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="white">
+                            <path
+                                d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                        </svg>
+                        Book Appointment
+                    </a>
+                    <a href="#services" class="btn btn-outline">Explore Services</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="hero-stat-num">500+</div>
+                        <div class="hero-stat-label">Happy Clients</div>
+                    </div>
+                    <div class="hero-stat" style="border-left:1px solid rgba(201,149,106,0.2);padding-left:32px;">
+                        <div class="hero-stat-num">15+</div>
+                        <div class="hero-stat-label">Services</div>
+                    </div>
+                    <div class="hero-stat" style="border-left:1px solid rgba(201,149,106,0.2);padding-left:32px;">
+                        <div class="hero-stat-num">3</div>
+                        <div class="hero-stat-label">Academy Courses</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-deco"></div>
+                <div class="hero-img-frame">
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700&q=85"
+                        alt="Premium Salon Experience" loading="eager" />
+                    <div class="hero-img-overlay">
+                        <div class="hero-img-overlay-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="white">
+                                <path
+                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                            </svg>
+                        </div>
+                        <div class="hero-img-overlay-text">
+                            <strong>Trusted by 500+ clients</strong>
+                            Premium care since day one
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about">
+        <div class="section-inner">
+            <div class="about-grid">
+                <div class="about-images reveal">
+                    <div class="about-img-main">
+                        <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=600&q=80"
+                            alt="Salon Interior" loading="lazy" />
+                    </div>
+                    <div class="about-img-secondary">
+                        <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=400&q=80"
+                            alt="Professional Stylist" loading="lazy" />
+                    </div>
+                    <div class="about-badge-float">
+                        <span>5★</span>
+                        <span>Rated</span>
+                    </div>
+                </div>
+                <div class="about-text reveal reveal-delay-2">
+                    <div class="section-header" style="text-align:left;margin-bottom:24px;">
+                        <div class="section-tag">Our Story</div>
+                        <h2 class="section-title">Crafting Beauty with <em>Passion</em></h2>
+                    </div>
+                    <p>
+                        VTrendd Family Salon is Thanjavur's premier destination for comprehensive beauty and
+                        wellness services. Located in the heart of RR Nagar, we bring world-class techniques
+                        and premium products to every client.
+                    </p>
+                    <p>
+                        Our team of certified professionals specializes in cutting-edge hair styling,
+                        advanced skin treatments, professional makeup artistry, and state-of-the-art
+                        laser treatments — all under one roof.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon">💇</div>
+                            <div>
+                                <div class="about-highlight-text">Expert Stylists</div>
+                                <div class="about-highlight-sub">Certified professionals</div>
+                            </div>
+                        </div>
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon">✨</div>
+                            <div>
+                                <div class="about-highlight-text">Premium Products</div>
+                                <div class="about-highlight-sub">Top quality brands</div>
+                            </div>
+                        </div>
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon">🏆</div>
+                            <div>
+                                <div class="about-highlight-text">Award Worthy</div>
+                                <div class="about-highlight-sub">Exceptional results</div>
+                            </div>
+                        </div>
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon">💆</div>
+                            <div>
+                                <div class="about-highlight-text">Relaxing Space</div>
+                                <div class="about-highlight-sub">Luxury environment</div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Book a Session</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section id="services">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <div class="section-tag">What We Offer</div>
+                <h2 class="section-title">Our <em>Premium</em> Services</h2>
+                <p class="section-desc">From everyday grooming to luxury transformations — we have everything you need
+                    to look and feel your best.</p>
+            </div>
+
+            <div class="services-filter reveal">
+                <button class="filter-btn active" data-filter="all">All Services</button>
+                <button class="filter-btn" data-filter="hair">Hair</button>
+                <button class="filter-btn" data-filter="skin">Skin</button>
+                <button class="filter-btn" data-filter="nails">Nails</button>
+                <button class="filter-btn" data-filter="makeup">Makeup</button>
+                <button class="filter-btn" data-filter="laser">Laser</button>
+            </div>
+
+            <div class="services-grid">
+                <!-- Hair Services -->
+                <div class="service-card reveal" data-category="hair">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600&q=80"
+                            alt="Hair Cut" loading="lazy" />
+                        <div class="service-img-overlay"></div>
+                        <div class="service-category-tag">Hair</div>
+                    </div>
+                    <div class="service-body">
+                        <div class="service-name">One Length Hair Cut</div>
+                        <div class="service-desc">Clean, precise single-length cut for a timeless, polished finish with
+                            expert styling.</div>
+                        <div class="service-footer">
+                            <div class="service-price">₹99 <span>onwards</span></div>
+                            <button class="service-book-btn" data-service-book="One Length Hair Cut">Book →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card reveal reveal-delay-1" data-category="hair">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=600&q=80"
+                            alt="Layer Cut" loading="lazy" />
+                        <div class="service-img-overlay"></div>
+                        <div class="service-category-tag">Hair</div>
+                    </div>
+                    <div class="service-body">
+                        <div class="service-name">Layer Cut</div>
+                        <div class="service-desc">Modern layered cut that adds dimension, volume, and movement to your
+                            hair.</div>
+                        <div class="service-footer">
+                            <div class="service-price">₹599 <span>onwards</span></div>
+                            <button class="service-book-btn" data-service-book="Layer Cut">Book →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card reveal reveal-delay-2" data-category="hair">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&q=80" alt="Hair Spa"
+                            loading="lazy" />
+                        <div class="service-img-overlay"></div>
+                        <div class="service-category-tag">Hair</div>
+                    </div>
+                    <div class="service-body">
+                        <div class="service-name">Hair Spa</div>
+                        <div class="service-desc">Deep conditioning treatment to restore shine, strength, and softness
+                            to your hair.</div>
+                        <div class="service-footer">
+                            <div class="service-price">₹799 <span>onwards</span></div>
+                            <button class="service-book-btn" data-service-book="Hair Spa">Book →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skin Services -->
+                <div class="service-card reveal" data-category="skin">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80"
+                            alt="Skin Facial" loading="lazy" />
+                        <div class="service-img-overlay"></div>
+                        <div class="service-category-tag">Skin</div>
+                    </div>
+                    <div class="service-body">
+                        <div class="service-name">Skin Lightening Facial</div>
+                        <div class="service-desc">Brightening facial treatment to even skin tone and restore natural
+                            radiance.</div>
+                        <div class="service-footer">
+                            <div class="service-price">₹699 <span>onwards</span></div>
+                            <button class="service-book-btn" data-service-book="Skin Lightening Facial">Book →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card reveal reveal-delay-1" data-category="skin">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=600&q=80"
+                            alt="Hydra Facial" loading="lazy" />
+                        <div class="service-img-overlay"></div>
+                        <div class="service-category-tag">Skin</div>
+                    </div>
+                    <div class="service-body">
+                        <div class="service-name">Hydra / Carbon Facial</div>
+                        <div class="service-desc">Advanced facial treatment for deep cleansing, hydration and visible
+                            glow. Most popular!</div>
+                        <div class="service-footer">
+                            <div class="service-price">₹1,999 <span>onwards</span></div>
+                            <button class="service-book-btn" data-service-book="Hydra / Carbon Facial">Book →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card reveal reveal-delay-2" data-category="skin">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600&q=80"
+                            alt="High Frequency Facial" loading="lazy" />
+                        <div class="service-img-overlay"></div>
+                        <div class="service-category-tag">Skin</div>
+                    </div>
+                    <div class="service-body">
+                        <div class="service-name">High Frequency Facial</div>
+                        <div class="service-desc">Cutting-edge frequency treatment for acne, anti-aging, and skin
+                            firming results.</div>
+                        <div class="service-footer">
+                            <div class="service-price">₹999 <span>onwards</span></div>
+                            <button class="service-book-btn" data-service-book="High Frequency Facial">Book →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nail Services -->
+                <div class="service-card reveal" data-category="nails">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80"
+                            alt="Crystal Manicure" loading="lazy" />
+                        <div class="service-img-overlay"></div>
+                        <div class="service-category-tag">Nails</div>
+                    </div>
+                    <div class="service-body">
+                        <div class="service-name">Crystal Manicure</div>
+                        <div class="service-desc">Luxurious hand treatment with crystal-infused polish for stunning,
+                            long-lasting results.</div>
+                        <div class="service-footer">
+                            <div class="service-price">₹399 <span>onwards</span></div>
+                            <button class="service-book-btn" data-service-book="Crystal Manicure">Book →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card reveal reveal-delay-1" data-category="nails">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1632345031435-8727f592d8eb?w=600&q=80"
+                            alt="Crystal Pedicure" loading="lazy" />
+                        <div class="service-img-overlay"></div>
+                        <div class="service-category-tag">Nails</div>
+                    </div>
+                    <div class="service-body">
+                        <div class="service-name">Crystal Pedicure</div>
+                        <div class="service-desc">Revitalizing foot treatment with exfoliation, crystal massage, and
+                            professional finish.</div>
+                        <div class="service-footer">
+                            <div class="service-price">₹899 <span>onwards</span></div>
+                            <button class="service-book-btn" data-service-book="Crystal Pedicure">Book →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Makeup & More -->
+                <div class="service-card reveal" data-category="makeup">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&q=80"
+                            alt="Professional Makeup" loading="lazy" />
+                        <div class="service-img-overlay"></div>
+                        <div class="service-category-tag">Makeup</div>
+                    </div>
+                    <div class="service-body">
+                        <div class="service-name">Professional Makeup</div>
+                        <div class="service-desc">From everyday looks to bridal glamour — our makeup artists transform
+                            your vision to reality.</div>
+                        <div class="service-footer">
+                            <div class="service-price">Custom <span>pricing</span></div>
+                            <button class="service-book-btn" data-service-book="Professional Makeup">Enquire →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRICING TABLE ===== -->
+    <section id="pricing">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <div class="section-tag">Transparent Pricing</div>
+                <h2 class="section-title">Service <em>Rates</em></h2>
+                <p class="section-desc">All our services are priced clearly. No hidden charges, no surprises.</p>
+            </div>
+
+            <div class="pricing-table-wrap reveal">
+                <div class="pricing-table-header">
+                    <span>Service Name</span>
+                    <span>Starting Price</span>
+                </div>
+                <div class="pricing-row">
+                    <div>
+                        <div class="pricing-service-name">Eye Brow Threading</div>
+                        <div class="pricing-service-tag">Beauty · Quick Service</div>
+                    </div>
+                    <div class="pricing-amount">₹09</div>
+                </div>
+                <div class="pricing-row">
+                    <div>
+                        <div class="pricing-service-name">One Length Hair Cut</div>
+                        <div class="pricing-service-tag">Hair · Classic</div>
+                    </div>
+                    <div class="pricing-amount">₹99</div>
+                </div>
+                <div class="pricing-row">
+                    <div>
+                        <div class="pricing-service-name">Men's Hair Cut & Trim</div>
+                        <div class="pricing-service-tag">Hair · Men's</div>
+                    </div>
+                    <div class="pricing-amount">₹199</div>
+                </div>
+                <div class="pricing-row">
+                    <div>
+                        <div class="pricing-service-name">U Cut</div>
+                        <div class="pricing-service-tag">Hair · Trending</div>
+                    </div>
+                    <div class="pricing-amount">₹299</div>
+                </div>
+                <div class="pricing-row">
+                    <div>
+                        <div class="pricing-service-name">Crystal Manicure</div>
+                        <div class="pricing-service-tag">Nails · Luxury</div>
+                    </div>
+                    <div class="pricing-amount">₹399</div>
+                </div>
+                <div class="pricing-row">
+                    <div>
+                        <div class="pricing-service-name">Oil Massage</div>
+                        <div class="pricing-service-tag">Wellness · Relaxing</div>
+                    </div>
+                    <div class="pricing-amount">₹499</div>
+                </div>
+                <div class="pricing-row">
+                    <div>
+                        <div class="pricing-service-name">Layer Cut</div>
+                        <div class="pricing-service-tag">Hair · Styling</div>
+                    </div>
+                    <div class="pricing-amount">₹599</div>
+                </div>
+                <div class="pricing-row">
+                    <div>
+                        <div class="pricing-service-name">Skin Lightening Facial</div>
+                        <div class="pricing-service-tag">Skin · Popular</div>
+                    </div>
+                    <div class="pricing-amount">₹699</div>
+                </div>
+                <div class="pricing-row">
+                    <div>
+                        <div class="pricing-service-name">Hair Spa</div>
+                        <div class="pricing-service-tag">Hair · Treatment</div>
+                    </div>
+                    <div class="pricing-amount">₹799</div>
+                </div>
+                <div class="pricing-row">
+                    <div>
+                        <div class="pricing-service-name">Crystal Pedicure</div>
+                        <div class="pricing-service-tag">Nails · Luxury</div>
+                    </div>
+                    <div class="pricing-amount">₹899</div>
+                </div>
+                <div class="pricing-row">
+                    <div>
+                        <div class="pricing-service-name">High Frequency Facial</div>
+                        <div class="pricing-service-tag">Skin · Advanced</div>
+                    </div>
+                    <div class="pricing-amount">₹999</div>
+                </div>
+                <div class="pricing-row">
+                    <div>
+                        <div class="pricing-service-name">Hydra / Carbon Facial</div>
+                        <div class="pricing-service-tag">Skin · Premium ⭐</div>
+                    </div>
+                    <div class="pricing-amount">₹1,999</div>
+                </div>
+            </div>
+
+            <div class="pricing-offers reveal" style="margin-top:32px;">
+                <div class="offer-card">
+                    <div class="offer-percent">50%</div>
+                    <div class="offer-text">
+                        <strong>OFF Lice Treatment</strong>
+                        <span>Limited period offer. Book now via WhatsApp to avail!</span>
+                        <br><br>
+                        <a href="#" onclick="openWA(WA.offer())" class="btn btn-outline"
+                            style="padding:8px 20px;font-size:0.65rem;color:white;border-color:rgba(255,255,255,0.4);">Claim
+                            Offer</a>
+                    </div>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-percent">50%</div>
+                    <div class="offer-text">
+                        <strong>OFF All Academy Courses</strong>
+                        <span>Enroll in Hair, Skin or Makeup courses at half price!</span>
+                        <br><br>
+                        <a href="#academy" class="btn btn-outline"
+                            style="padding:8px 20px;font-size:0.65rem;color:white;border-color:rgba(255,255,255,0.4);">Enroll
+                            Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GALLERY ===== -->
+    <section id="gallery">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <div class="section-tag">Before & After</div>
+                <h2 class="section-title">Our <em>Transformations</em></h2>
+                <p class="section-desc">Real results from real clients. See the magic of our skilled team.</p>
+            </div>
+
+            <div class="gallery-grid reveal">
+                <div class="gallery-item wide">
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=900&q=80"
+                        alt="Hair Transformation" loading="lazy" />
+                    <div class="gallery-item-overlay"><span class="gallery-item-label">Hair Transformation</span></div>
+                </div>
+                <div class="gallery-item tall">
+                    <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=500&q=80"
+                        alt="Makeup Artistry" loading="lazy" />
+                    <div class="gallery-item-overlay"><span class="gallery-item-label">Makeup Artistry</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=500&q=80"
+                        alt="Skin Treatment" loading="lazy" />
+                    <div class="gallery-item-overlay"><span class="gallery-item-label">Skin Treatment</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=500&q=80"
+                        alt="Nail Extension" loading="lazy" />
+                    <div class="gallery-item-overlay"><span class="gallery-item-label">Nail Extensions</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=500&q=80" alt="Layer Cut"
+                        loading="lazy" />
+                    <div class="gallery-item-overlay"><span class="gallery-item-label">Layer Cut Styling</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=500&q=80" alt="Hair Color"
+                        loading="lazy" />
+                    <div class="gallery-item-overlay"><span class="gallery-item-label">Colour & Style</span></div>
+                </div>
+            </div>
+
+            <div style="text-align:center;margin-top:40px;" class="reveal">
+                <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:16px;">Follow us for more
+                    transformations & updates</p>
+                <a href="https://instagram.com/vtrenddfamilysaloon" target="_blank" class="btn btn-outline">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                    </svg>
+                    @vtrenddfamilysaloon
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ACADEMY ===== -->
+    <section id="academy">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <div class="section-tag">Learn with Us</div>
+                <h2 class="section-title">VTrendd <em>Beauty Academy</em></h2>
+                <p class="section-desc">Launch your career in beauty. Professional training programs for beginners and
+                    experienced stylists.</p>
+            </div>
+
+            <div class="academy-grid">
+                <div class="reveal">
+                    <div class="academy-courses">
+                        <div class="course-card">
+                            <div class="course-icon">💇</div>
+                            <div class="course-info">
+                                <div class="course-name">Hair Styling Course</div>
+                                <div class="course-detail">Cuts, coloring, extensions, treatments & advanced techniques.
+                                    Beginner to professional.</div>
+                            </div>
+                            <span class="course-offer-badge">50% OFF</span>
+                        </div>
+                        <div class="course-card">
+                            <div class="course-icon">✨</div>
+                            <div class="course-info">
+                                <div class="course-name">Skin Care Course</div>
+                                <div class="course-detail">Facials, treatments, laser basics, advanced skincare
+                                    protocols and client consultation.</div>
+                            </div>
+                            <span class="course-offer-badge">50% OFF</span>
+                        </div>
+                        <div class="course-card">
+                            <div class="course-icon">💄</div>
+                            <div class="course-info">
+                                <div class="course-name">Makeup Artistry Course</div>
+                                <div class="course-detail">Bridal, editorial, everyday & special effects makeup.
+                                    Portfolio building included.</div>
+                            </div>
+                            <span class="course-offer-badge">50% OFF</span>
+                        </div>
+                    </div>
+                    <div
+                        style="margin-top:28px;padding:24px;background:var(--dark-card);border:var(--border-subtle);border-radius:var(--radius);">
+                        <div
+                            style="font-size:0.7rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--rose-gold);margin-bottom:12px;">
+                            Why Join Our Academy?</div>
+                        <div style="display:grid;gap:10px;">
+                            <div style="font-size:0.8rem;color:var(--text-muted);display:flex;gap:10px;"><span
+                                    style="color:var(--rose-gold);">✦</span> Hands-on practical training from day 1
+                            </div>
+                            <div style="font-size:0.8rem;color:var(--text-muted);display:flex;gap:10px;"><span
+                                    style="color:var(--rose-gold);">✦</span> Certificate upon course completion</div>
+                            <div style="font-size:0.8rem;color:var(--text-muted);display:flex;gap:10px;"><span
+                                    style="color:var(--rose-gold);">✦</span> Flexible batch timings available</div>
+                            <div style="font-size:0.8rem;color:var(--text-muted);display:flex;gap:10px;"><span
+                                    style="color:var(--rose-gold);">✦</span> Placement assistance provided</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="academy-enroll-form reveal reveal-delay-2">
+                    <h3>Enroll <em style="color:var(--rose-gold);">Today</em></h3>
+                    <p>Fill in your details and we'll reach out via WhatsApp with course details and enrollment process.
+                    </p>
+                    <form id="academyForm">
+                        <div class="form-group">
+                            <label>Your Full Name *</label>
+                            <input type="text" name="student_name" placeholder="Enter your name" required />
+                        </div>
+                        <div class="form-group">
+                            <label>WhatsApp Number *</label>
+                            <input type="tel" name="student_phone" placeholder="+91 XXXXXXXX" required />
+                        </div>
+                        <div class="form-group">
+                            <label>Course Interested In *</label>
+                            <select name="course" required>
+                                <option value="" disabled selected>Select a course</option>
+                                <option value="Hair Styling Course">💇 Hair Styling Course</option>
+                                <option value="Skin Care Course">✨ Skin Care Course</option>
+                                <option value="Makeup Artistry Course">💄 Makeup Artistry Course</option>
+                                <option value="All Courses Bundle">🌟 All Courses Bundle</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Experience Level</label>
+                            <select name="experience">
+                                <option value="" disabled selected>Select your level</option>
+                                <option value="Complete Beginner">Complete Beginner</option>
+                                <option value="Some Experience">Some Experience</option>
+                                <option value="Professional Upgrading">Professional Upgrading</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="white">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+                            </svg>
+                            Send Enrollment via WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section id="reviews">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <div class="section-tag">Client Love</div>
+                <h2 class="section-title">What They <em>Say</em></h2>
+                <p class="section-desc">Real reviews from our valued clients across Thanjavur.</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card reveal">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">Best salon experience I've ever had in Thanjavur! The hair spa was absolutely
+                        wonderful — my hair feels so healthy and shiny now. The staff is extremely professional and
+                        friendly.</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar"><img src="https://i.pravatar.cc/80?img=5" alt="Client"
+                                loading="lazy" /></div>
+                        <div>
+                            <div class="reviewer-name">Priya Ramesh</div>
+                            <div class="reviewer-label">Hair Spa Client</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal reveal-delay-1">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">I enrolled in the makeup course here and it's been life-changing! The trainer
+                        is very skilled and teaches with patience. 50% off was amazing value. Highly recommend to
+                        anyone!</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar"><img src="https://i.pravatar.cc/80?img=9" alt="Client"
+                                loading="lazy" /></div>
+                        <div>
+                            <div class="reviewer-name">Kavya Suresh</div>
+                            <div class="reviewer-label">Makeup Course Student</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal reveal-delay-2">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">The Hydra Carbon Facial was fantastic! My skin looks 10 years younger. The
+                        ambiance is premium, hygienic, and very relaxing. VTrendd is hands down the best salon in
+                        Thanjavur.</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar"><img src="https://i.pravatar.cc/80?img=15" alt="Client"
+                                loading="lazy" /></div>
+                        <div>
+                            <div class="reviewer-name">Lakshmi Narayanan</div>
+                            <div class="reviewer-label">Facial Treatment Client</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">My bridal makeup was absolutely perfect! Every tiny detail was taken care of
+                        with so much love and precision. I felt like a queen. Thank you VTrendd team!</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar"><img src="https://i.pravatar.cc/80?img=20" alt="Client"
+                                loading="lazy" /></div>
+                        <div>
+                            <div class="reviewer-name">Deepa Krishnamurthy</div>
+                            <div class="reviewer-label">Bridal Makeup Client</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal reveal-delay-1">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">Crystal Pedicure was so relaxing and my nails looked gorgeous after! The
+                        staff is very gentle and caring. Pricing is very reasonable for the premium quality. Will come
+                        back every month!</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar"><img src="https://i.pravatar.cc/80?img=22" alt="Client"
+                                loading="lazy" /></div>
+                        <div>
+                            <div class="reviewer-name">Anitha Sundaram</div>
+                            <div class="reviewer-label">Nail Treatment Client</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal reveal-delay-2">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">The layer cut transformed my entire look! I've been to many salons in
+                        Thanjavur but VTrendd's level of precision and expertise is unmatched. Booking is so easy on
+                        WhatsApp too.</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar"><img src="https://i.pravatar.cc/80?img=25" alt="Client"
+                                loading="lazy" /></div>
+                        <div>
+                            <div class="reviewer-name">Meera Balaji</div>
+                            <div class="reviewer-label">Hair Styling Client</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT & BOOKING ===== -->
+    <section id="contact">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <div class="section-tag">Visit Us</div>
+                <h2 class="section-title">Book Your <em>Appointment</em></h2>
+                <p class="section-desc">Reserve your slot and let our experts take care of the rest.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <div class="section-header" style="text-align:left;margin-bottom:28px;">
+                        <h2 class="section-title" style="font-size:2rem;">Get In <em>Touch</em></h2>
+                    </div>
+                    <p>We'd love to have you visit VTrendd Family Salon. Reach out through WhatsApp, email, or just drop
+                        by during our working hours.</p>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-item-icon">📍</div>
+                            <div>
+                                <div class="contact-item-label">Location</div>
+                                <div class="contact-item-value">B.G Naidu Upstairs, New Housing Unit</div>
+                                <div class="contact-item-sub">RR Nagar Bus Stop, Thanjavur – 613005</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon">📱</div>
+                            <div>
+                                <div class="contact-item-label">WhatsApp / Phone</div>
+                                <div class="contact-item-value">+91 98765 43210</div>
+                                <div class="contact-item-sub">Tap to chat instantly on WhatsApp</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon">✉️</div>
+                            <div>
+                                <div class="contact-item-label">Email</div>
+                                <div class="contact-item-value">vaishnavi19071993@gmail.com</div>
+                                <div class="contact-item-sub">We reply within 24 hours</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon">🕐</div>
+                            <div>
+                                <div class="contact-item-label">Working Hours</div>
+                                <div class="hours-grid" style="margin-top:6px;">
+                                    <div class="hours-row"><span>Tuesday – Sunday</span><span>09:00 AM – 09:00 PM</span>
+                                    </div>
+                                    <div class="hours-row"><span>Monday</span><span
+                                            style="color:var(--rose-gold);">Closed / By Appointment</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                        <a href="https://wa.me/919876543210" target="_blank" class="btn btn-whatsapp">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="white">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+                            </svg>
+                            Chat on WhatsApp
+                        </a>
+                        <a href="https://instagram.com/vtrenddfamilysaloon" target="_blank" class="btn btn-outline">📸
+                            Instagram</a>
+                    </div>
+                </div>
+
+                <div class="booking-form reveal reveal-delay-2">
+                    <h3>Quick <em style="color:var(--rose-gold);">Booking</em></h3>
+                    <p>Fill the form — we'll confirm your slot via WhatsApp within minutes.</p>
+                    <form id="bookingForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Your Name *</label>
+                                <input type="text" name="name" placeholder="Full name" required />
+                            </div>
+                            <div class="form-group">
+                                <label>Phone / WhatsApp *</label>
+                                <input type="tel" name="phone" placeholder="+91 XXXXXXXX" required />
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Select Service *</label>
+                            <select name="service" required>
+                                <option value="" disabled selected>Choose a service…</option>
+                                <optgroup label="Hair Services">
+                                    <option>Eye Brow Threading</option>
+                                    <option>One Length Hair Cut</option>
+                                    <option>Men's Hair Cut & Trim</option>
+                                    <option>U Cut</option>
+                                    <option>Layer Cut</option>
+                                    <option>Hair Spa</option>
+                                </optgroup>
+                                <optgroup label="Skin Treatments">
+                                    <option>Skin Lightening Facial</option>
+                                    <option>High Frequency Facial</option>
+                                    <option>Hydra / Carbon Facial</option>
+                                </optgroup>
+                                <optgroup label="Nails & Wellness">
+                                    <option>Crystal Manicure</option>
+                                    <option>Crystal Pedicure</option>
+                                    <option>Oil Massage</option>
+                                </optgroup>
+                                <optgroup label="Special Services">
+                                    <option>Lice Treatment (50% OFF)</option>
+                                    <option>Professional Makeup</option>
+                                    <option>Laser Treatment</option>
+                                    <option>Nail Extensions</option>
+                                </optgroup>
+                            </select>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Preferred Date *</label>
+                                <input type="date" name="date" required />
+                            </div>
+                            <div class="form-group">
+                                <label>Preferred Time *</label>
+                                <select name="time" required>
+                                    <option value="" disabled selected>Choose time…</option>
+                                    <option>09:00 AM</option>
+                                    <option>10:00 AM</option>
+                                    <option>11:00 AM</option>
+                                    <option>12:00 PM</option>
+                                    <option>01:00 PM</option>
+                                    <option>02:00 PM</option>
+                                    <option>03:00 PM</option>
+                                    <option>04:00 PM</option>
+                                    <option>05:00 PM</option>
+                                    <option>06:00 PM</option>
+                                    <option>07:00 PM</option>
+                                    <option>08:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Special Requests (Optional)</label>
+                            <textarea name="notes"
+                                placeholder="Any specific requirements, allergies, preferences…"></textarea>
+                        </div>
+                        <div class="form-submit-row">
+                            <button type="submit" class="btn btn-primary" style="justify-content:center;">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="white">
+                                    <path
+                                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+                                </svg>
+                                Confirm via WhatsApp
+                            </button>
+                            <p style="font-size:0.7rem;color:var(--text-muted);text-align:center;">
+                                You'll be redirected to WhatsApp with all details pre-filled
+                            </p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MAP ===== -->
+    <div class="map-section">
+        <iframe src="https://maps.google.com/maps?q=RR+Nagar,+Thanjavur,+Tamil+Nadu+613005&output=embed" allowfullscreen
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="VTrendd Family Salon Location">
+        </iframe>
+        <div class="map-overlay-card">
+            <h4>📍 VTrendd Family Salon</h4>
+            <p>B.G Naidu Upstairs, New Housing Unit,<br>RR Nagar Bus Stop,<br>Thanjavur – 613005</p>
+            <a href="https://maps.google.com/?q=RR+Nagar+Thanjavur" target="_blank" class="map-direction-btn">
+                Get Directions →
+            </a>
+        </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="section-inner">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#hero" class="nav-logo" style="margin-bottom:0;">
+                        <div class="nav-logo-icon">V</div>
+                        <div>
+                            <div class="nav-logo-text">VTRENDD</div>
+                            <span class="nav-logo-sub">Family Salon</span>
+                        </div>
+                    </a>
+                    <p>Thanjavur's premium destination for beauty, wellness, and personal care. Expert stylists,
+                        advanced treatments, and a luxury experience await you.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/vtrenddfamilysaloon" target="_blank" class="social-link"
+                            title="Instagram">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/919876543210" target="_blank" class="social-link" title="WhatsApp">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.114 1.524 5.84L0 24l6.322-1.502A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.969 0-3.813-.56-5.373-1.53l-.385-.228-3.995.948.995-3.89-.253-.404A9.96 9.96 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z" />
+                            </svg>
+                        </a>
+                        <a href="mailto:vaishnavi19071993@gmail.com" class="social-link" title="Email">✉</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Services</h5>
+                    <ul class="footer-links">
+                        <li><a href="#services">Hair Styling</a></li>
+                        <li><a href="#services">Skin Treatments</a></li>
+                        <li><a href="#services">Makeup Services</a></li>
+                        <li><a href="#services">Nail Extensions</a></li>
+                        <li><a href="#services">Laser Treatments</a></li>
+                        <li><a href="#services">Oil Massage</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Academy</h5>
+                    <ul class="footer-links">
+                        <li><a href="#academy">Hair Styling Course</a></li>
+                        <li><a href="#academy">Skin Care Course</a></li>
+                        <li><a href="#academy">Makeup Artistry</a></li>
+                        <li><a href="#academy">Enroll Now</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Visit Us</h5>
+                    <ul class="footer-links">
+                        <li><a href="#contact">Book Appointment</a></li>
+                        <li><a href="#reviews">Client Reviews</a></li>
+                        <li><a href="#gallery">Photo Gallery</a></li>
+                        <li><a href="https://wa.me/919876543210" target="_blank">WhatsApp Us</a></li>
+                    </ul>
+                    <div
+                        style="margin-top:20px;padding:16px;background:var(--dark-card);border:var(--border-subtle);border-radius:var(--radius);">
+                        <div
+                            style="font-size:0.65rem;color:var(--text-muted);letter-spacing:0.15em;text-transform:uppercase;margin-bottom:8px;">
+                            Open Today</div>
+                        <div style="font-size:0.88rem;color:var(--rose-light);font-weight:600;">9:00 AM – 9:00 PM</div>
+                        <div style="font-size:0.7rem;color:var(--text-muted);margin-top:4px;">Tue – Sun</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-copy">© 2025 <span>VTrendd Family Salon</span>. All rights reserved. Thanjavur, Tamil
+                    Nadu.</div>
+                <div class="footer-copy">Made with <span>♥</span> for beauty lovers</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== FLOATING WHATSAPP ===== -->
+    <div class="whatsapp-float">
+        <div class="whatsapp-tooltip">Chat with us ✨</div>
+        <a href="https://wa.me/919876543210" target="_blank" class="whatsapp-btn" id="whatsappBtn"
+            title="Chat on WhatsApp">
+            <div class="whatsapp-pulse"></div>
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.114 1.524 5.84L0 24l6.322-1.502A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.969 0-3.813-.56-5.373-1.53l-.385-.228-3.995.948.995-3.89-.253-.404A9.96 9.96 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z" />
+            </svg>
+        </a>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
